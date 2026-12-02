@@ -12,6 +12,7 @@ This repository contains publicly released resources created in the context of t
     - [ParaEPS](#paraeps)
     - [ParaNLP](#paranlp)
   - [5. Parallel abstracts from all theses.fr (ARTS2026)](#5-parallel-abstracts-from-all-thesesfr-arts2026)
+  - [6. Terminology errors in machine-translated Earth science articles (GERAS 2026)](#6-terminology-errors-in-machine-translated-earth-science-articles-geras-2026)
 
 ----------------
 
@@ -185,5 +186,30 @@ author={Ziqian Peng, Lichao Zhu, Maxime Bouthors, François Yvon.},
 booktitle={Atelier sur l'Analyse et la Recherche de Textes Scientifiques},
 year={2026},
 url={https://openreview.net/forum?id=BGcECDvEjw},
+}
+```
+
+<a id="geras2026-step-terms-mt"></a>
+## 6. Terminology errors in machine-translated Earth science articles (GERAS 2026)
+
+The data in [STEP-terms-MT-GERAS2026](STEP-terms-MT-GERAS2026) correspond to ten research articles in Earth and Planetary Sciences, translated from English into French by the MaTOS document-level MT system. Each occurrence of a base term or of one of its variants (3,377 in total) is annotated with its translation, variation type, error labels and severity.
+
+This data has been presented in:
+
+> José Cornejo Cárcamo, Natalie Kübler and Alexandra Mestivier. 2026. Qualitative analysis of machine-translated terms and their intratextual variants: how does the machine handle variation? Rencontres Doctorales Monique Mémet, 47th GERAS Conference, Dijon, France.
+
+If you would like to use this data, please use the following citation:
+
+```
+@inproceedings{carcamo:hal-05560658,
+  TITLE = {{Qualitative analysis of machine-translated terms and their intratextual variants: how does the machine handle variation?}},
+  AUTHOR = {Cornejo C{\'a}rcamo, Jos{\'e} and K{\"u}bler, Natalie and Mestivier, Alexandra},
+  URL = {https://hal.science/hal-05560658},
+  BOOKTITLE = {{Rencontres Doctorales Monique M{\'e}met -- 47e colloque du GERAS}},
+  ADDRESS = {Dijon, France},
+  ORGANIZATION = {{Groupe d'Etude et de Recherche en Anglais de Sp{\'e}cialit{\'e} (GERAS)}},
+  YEAR = {2026},
+  MONTH = Mar,
+  HAL_ID = {hal-05560658},
 }
 ```
