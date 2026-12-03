@@ -1,6 +1,6 @@
 # STEP-terms-MT
 
-Ten research articles in Earth and Planetary Sciences (STEP), written in English, were translated in full into French by the document-level MT system developed in MaTOS (Peng et al., 2025), trained on abstracts of scientific articles in this domain. In the translations, each occurrence of a base term (TV) or of one of its variants (V) was annotated by hand with its French translation, variation type, error labels and severity. Variation types follow Cornejo Cárcamo et al. (2025), error labels follow Cornejo Cárcamo et al. (2026). The annotation protocol and both typologies are in `docs/` (in French).
+Ten research articles in Earth and Planetary Sciences (STEP), written in English, were translated in full into French by the document-level MT system developed in MaTOS (Peng et al., 2025), trained on abstracts of scientific articles in this domain. In the translations, each occurrence of a base term (TV) or of one of its variants (V) was annotated by hand with its French translation, variation type, error labels and severity. Variation types follow (Cornejo Cárcamo et al., 2025), error labels follow (Cornejo Cárcamo et al., 2026). The annotation protocol and both typologies are in `docs/` (in French).
 
 | | |
 |---|---:|
