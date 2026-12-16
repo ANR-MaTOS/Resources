@@ -36,21 +36,39 @@ Positions are character offsets in the sentence as given in `segments.tsv`. They
 ## Citation
 
 ```
-@inproceedings{carcamo:hal-05560658,
-  TITLE = {{Qualitative analysis of machine-translated terms and their intratextual variants: how does the machine handle variation?}},
-  AUTHOR = {Cornejo C{\'a}rcamo, Jos{\'e} and K{\"u}bler, Natalie and Mestivier, Alexandra},
-  URL = {https://hal.science/hal-05560658},
-  BOOKTITLE = {{Rencontres Doctorales Monique M{\'e}met -- 47e colloque du GERAS}},
-  ADDRESS = {Dijon, France},
-  ORGANIZATION = {{Groupe d'Etude et de Recherche en Anglais de Sp{\'e}cialit{\'e} (GERAS)}},
+@inproceedings{cornejocarcamo:hal-05898557,
+  TITLE = {{Annotation humaine de la variation dénominative et des erreurs terminologiques dans les sorties de traduction automatique
+}},
+  AUTHOR = {Cornejo C{\'a}rcamo, Jos{\'e} and K{\"u}bler, Natalie and Mestivier, Alexandra and Zhu, Lichao},
+  URL = {https://hal.science/hal-05898557},
+  BOOKTITLE = {{Livrable D4.2-1}},
+  ADDRESS = {Paris, France},
+  ORGANIZATION = {{Projet ANR MaTOS}},
   YEAR = {2026},
-  MONTH = Mar,
-  HAL_ID = {hal-05560658},
+  MONTH = Dec,
+  HAL_ID = {hal-05898557},
 }
 ```
 
-## References
+## Project References
 
-- Cornejo Cárcamo, J., Kübler, N., Mestivier, A. and Zhu, L. (2025). Proposition d'une méthodologie pour l'annotation de la variation dénominative dans les textes scientifiques en sciences de la Terre. Beyond Single Words, Paris. https://hal.science/hal-05442584
-- Cornejo Cárcamo, J., Kübler, N. and Mestivier, A. (2026). Qualitative analysis of machine-translated terms and their intratextual variants: how does the machine handle variation? Rencontres Doctorales Monique Mémet, 47th GERAS Conference, Dijon. https://hal.science/hal-05560658
-- Peng, Z., Bawden, R. and Yvon, F. (2025). Investigating Length Issues in Document-level Machine Translation. Proceedings of Machine Translation Summit XX, Volume 1, pages 4–23. https://aclanthology.org/2025.mtsummit-1.3/
+– Cornejo Cárcamo, J., Kübler, N., Mestivier, A. & Zhu, L. (2026). Annotation humaine de la variation dénominative et des erreurs terminologiques dans les sorties de traduction automatique. Livrable D4.2-1, Projet ANR MaTOS. https://hal.science/hal-05898557
+
+– Cornejo Cárcamo, J., Kübler, N., & Mestivier, A. (2026a). Annotation de la variation terminologique intratextuelle: Défis méthodologiques et mise en pratique sur Label Studio. Colloque international des Étudiant\timeses chercheur\timeseuses en DIdactique des langues et en Linguistique (CEDIL). https://hal.science/hal-05672038
+
+– Cornejo Cárcamo, J., Kübler, N., & Mestivier, A. (2026b). Caractérisation de la variation terminologique en sciences de la Terre et des Planètes. École Doctorale 661 Sciences du langage. https://hal.science/hal-05658216
+
+– Cornejo Cárcamo, J., Kübler, N., & Mestivier, A. (2026c). Qualitative analysis of machine-translated terms and their intratextual variants: How does the machine handle variation? Rencontres Doctorales Monique Mémet – 47e colloque du GERAS. https://hal.science/hal-05560658
+
+– Cornejo Cárcamo, J., Kübler, N., Mestivier, A., & Zhu, L. (2025). Proposition d’une méthodologie pour l’annotation de la variation dénominative dans les textes scientifiques en sciences de la Terre. Beyond Single Words, Paris, France. https://hal.science/hal-05442584
+
+– Cornejo Cárcamo, J., Mestivier, A., & Kübler, N. (2026, August 31). Specialised LLMs for Scientific Automatic Translation. European Society for the Study of English – Seminar 16: Translation and AI: Training and Practice. https://hal.science/hal-05736566
+
+– Dahan, N., Yvon, F., & Bawden, R. (2026, October 28). TermJudge: A Document-Level Metric Judging, Not Counting, Terminology in Machine Translation Evaluation. WMT 2026 - The Eleventh Conference in Machine Translation. https://hal.science/hal-05762452
+
+– Peng, Z., Bawden, R., & Yvon, F. (2025a). Investigating Length Issues in Document-level Machine Translation (arXiv:2412.17592). arXiv. https://doi.org/10.48550/arXiv.2412.17592
+
+– Peng, Z., Bawden, R., & Yvon, F. (2025b). Self-Retrieval from Distant Contexts for Document-Level Machine Translation. WMT 2025 - Conference on Machine Translation. https://hal.science/hal-05353046
+– Peng, Z., Zhu, L., Bawden, R., Bénard, M., Clergerie, É. D. L., Huguin, M., Kübler, N., Lerner, P., Mestivier, A., & Yvon, F. (2026). Parallel Corpora of Scholarly Documents for English-French Machine Translation. 84–95. https://doi.org/10.63317/2jm9pkbjkg95
+
+– Rossi, C., Cornejo Cárcamo, J., Kübler, N., & Mestivier, A. (2026, September 4). Errare humanum est: Regards croisés sur l’erreur en traduction humaine et automatique. Journée d’études Repenser l’erreur en traduction. https://hal.science/hal-05742555
