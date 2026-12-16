@@ -143,7 +143,7 @@ Before reusing the article texts or their translations, check the licence of eac
 @inproceedings{cornejocarcamo:hal-05898557,
   TITLE = {{Annotation humaine de la variation dénominative et des erreurs terminologiques dans les sorties de traduction automatique
 }},
-  AUTHOR = {Cornejo C{\'a}rcamo, Jos{\'e} and K{\"u}bler, Natalie and Mestivier, Alexandra and Zhu, Lichao},
+  AUTHOR = {Cornejo Cárcamo, José and Kübler, Natalie and Mestivier, Alexandra and Zhu, Lichao},
   URL = {https://hal.science/hal-05898557},
   BOOKTITLE = {{Livrable D4.2-1}},
   ADDRESS = {Paris, France},
@@ -173,7 +173,7 @@ This work was carried out within the ANR project MaTOS (Machine Translation for 
 
 – Cornejo Cárcamo, J., Kübler, N., Mestivier, A., & Zhu, L. (2026). Human annotation of denominative variation and terminological errors in the machine translation of Earth and Planetary Sciences research articles (English→French). https://doi.org/10.5281/zenodo.25098984
 
-– Cornejo Cárcamo, J., Kübler, N., & Mestivier, A. (2026a). Annotation de la variation terminologique intratextuelle: Défis méthodologiques et mise en pratique sur Label Studio. Colloque international des Étudiant\timeses chercheur\timeseuses en DIdactique des langues et en Linguistique (CEDIL). https://hal.science/hal-05672038
+– Cornejo Cárcamo, J., Kübler, N., & Mestivier, A. (2026a). Annotation de la variation terminologique intratextuelle: Défis méthodologiques et mise en pratique sur Label Studio. Colloque international des Étudiant·es chercheur·euses en DIdactique des langues et en Linguistique (CEDIL). https://hal.science/hal-05672038
 
 – Cornejo Cárcamo, J., Kübler, N., & Mestivier, A. (2026b). Caractérisation de la variation terminologique en sciences de la Terre et des Planètes. École Doctorale 661 Sciences du langage. https://hal.science/hal-05658216
 
