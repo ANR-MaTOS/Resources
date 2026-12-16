@@ -4,7 +4,7 @@
     python3 scripts/build_dataset.py
 
 Entrées (lecture seule)
-  raw/Source_TA_alignés/Texte_<n>_ENFR_*.xlsx          phrases EN et sortie de TA FR, une paire par ligne
+  raw/Source_TA_aligned/Texte_<n>_ENFR_*.xlsx          phrases EN et sortie de TA FR, une paire par ligne
   raw/Annotations_clean_erreursTA/*Texte<n>_clean_variation*.xlsx   une ligne par occurrence annotée
   docs/typologie_des_erreurs_terminologiques.md        définitions des codes d'erreur
   scripts/decisions_manuelles_traduction.tsv           positions françaises tranchées à la main
