@@ -6,7 +6,7 @@ Ten research articles in Earth and Planetary Sciences (STEP), written in English
 |---|---:|
 | articles | 10 |
 | sentence pairs | 4,432 |
-| term families | 260 |
+| term chains | 260 |
 | term occurrences | 3,377 (1,505 TV, 1,872 V) |
 | error labels | 4,329 |
 
